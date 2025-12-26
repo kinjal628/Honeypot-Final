@@ -19,3 +19,9 @@ A lightweight network security tool built with Python that mimics a vulnerable L
 1. **Start the Honeypot (The Trap):**
    ```bash
    python honey.py
+
+
+https://github.com/user-attachments/assets/eecbf4f0-757e-4452-82d4-59ccf7f720be
+
+
+   
